@@ -1,0 +1,6 @@
+{
+  "name": "POSHAAKHOUSE",
+  "description": "POSHAAKHOUSE — Modern Luxury Men's Fashion & Tailored Essentials in India. Elevate your style and define your identity with tailored shirts, Supima t-shirts, pleated trousers, selvedge denim, and structured outerwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
